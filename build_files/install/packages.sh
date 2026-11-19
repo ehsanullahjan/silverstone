@@ -28,7 +28,6 @@ INCLUDED_PACKAGES=(
 	mise
 	ripgrep
 	starship
-	tldr
 	tmux
 	trash-cli
 	vim
