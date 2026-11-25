@@ -3,4 +3,5 @@
   <short>local-send</short>
   <description>Share files to nearby devices</description>
   <port protocol="tcp" port="53317"/>
+  <port protocol="udp" port="53317"/>
 </service>
